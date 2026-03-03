@@ -1,16 +1,41 @@
-## Hi there 👋
+# Nelson Rojas Camones
 
-<!--
-**nelsiton20/nelsiton20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy un Desarrollador FullStack con mayor enfoque en backend. 
 
-Here are some ideas to get you started:
+Especializado en construir APIs robustas y aplicaciones escalables utilizando Django, FastAPI y Spring Boot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mi stack tecnológico 
+
+**Frontend**
+- React
+- NextJS
+
+**Backend**
+- FastAPI
+- Django Rest Framework (Django)
+- Spring Boot
+
+**Databases**
+- PostgreSQL
+- MySQL
+
+**Devops**
+- AWS
+
+## Mis proyectos
+
+### Plataforma web para empresa agrícola
+Sistema web corporativo con carrito de pedidos integrado a WhatsApp para automatizar la recepción de órdenes.
+
+**Responsabilidades técnicas:**
+- Análisis de requerimientos
+- Modelado de base de datos en MySQL
+- Desarrollo backend con Django
+
+**Stack**: Django, AWS, MySQL
+
+Código: https://viveromonteverde.com/
+
+## Contacto:
+- LinkedIn: https://www.linkedin.com/in/nelson-rojas-camones-9a34582ba/
+- Email: nelsonrca2006@gmail.com
